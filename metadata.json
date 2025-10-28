@@ -1,0 +1,5 @@
+{
+  "name": "SoleStride - Modern Shoe Store",
+  "description": "A modern e-commerce single-page application for selling shoes. Features a product catalog, shopping cart, and a streamlined checkout process, built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
